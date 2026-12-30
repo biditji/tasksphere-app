@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- What Android 11 and older show until the app has drawn its first frame. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/page_day" />
+    <item android:drawable="@drawable/start_day" android:gravity="center" android:width="288dp" android:height="288dp" />
+</layer-list>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The page by day and by night, as in lib/theme.dart. -->
+    <color name="page_day">#FFFFFFFF</color>
+    <color name="page_night">#FF0C0C0C</color>
+    <!-- The green of the table, behind the app icon. -->
+    <color name="cloth">#FF0B7046</color>
+</resources>
